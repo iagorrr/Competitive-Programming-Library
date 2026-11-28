@@ -149,7 +149,7 @@ struct SA {
 
         if (l > r) swap(l, r);
 
-        return rmq.query(l, r);
+        return rmq.query(l, r-1);
     }
 
     // string s = a + '+' + b;
